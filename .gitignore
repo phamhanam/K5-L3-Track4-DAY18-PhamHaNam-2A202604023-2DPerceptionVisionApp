@@ -1,8 +1,12 @@
 .venv/
 __pycache__/
+*.pyc
 .DS_Store
 .ipynb_checkpoints/
 runs/
 .env
 dataset/labels/*.cache
-/yolo26n.pt
+/yolo*.pt
+weights/
+raw_data/
+*.mp4

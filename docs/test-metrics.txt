@@ -1,0 +1,25 @@
+=== FreshGuard Held-Out Test Evaluation ===
+Weights: models\final.pt
+Test images: 18
+Frozen val confidence threshold: 0.20
+Avg inference latency: 42.3 ms/image (device=cuda)
+
+Kết quả test: mAP50 = 0.528, mAP50-95 = 0.425, Precision = 0.667, Recall = 0.432, F1 = 0.525
+
+Operating point counts @ conf=0.20: TP=16, FP=8, FN=21
+  - fresh_fruit : TP=13 FP=1 FN=18 | P=0.929 R=0.419 F1=0.578
+  - rotten_fruit: TP=3 FP=7 FN=3 | P=0.300 R=0.500 F1=0.375
+
+=== Zero-Shot Baseline Comparison (YOLO-World zero-shot) ===
+Baseline frozen val conf=0.15 | test latency=38.0 ms/image
+Zero-shot test @ conf=0.15: Precision = 0.380, Recall = 0.514, F1 = 0.437
+
+Test images with errors: 10 (saved top 8 to docs/errors/)
+  - docs/errors/error_01_wiki_cogdogblog_ccd5cd1236.jpg | fp=[] | fn=['fresh_fruit', 'fresh_fruit', 'fresh_fruit', 'fresh_fruit', 'fresh_fruit', 'fresh_fruit']
+  - docs/errors/error_02_wiki_judgefloro_db32c2cd35.jpg | fp=['false_positive'] | fn=['fresh_fruit', 'fresh_fruit', 'fresh_fruit', 'fresh_fruit']
+  - docs/errors/error_03_wiki_algirdas_at_lithuanian_.jpg | fp=['false_positive', 'false_positive', 'false_positive'] | fn=['rotten_fruit']
+  - docs/errors/error_04_wiki_bahnmoeller_561adea8cf.jpg | fp=['false_positive'] | fn=['fresh_fruit', 'fresh_fruit', 'fresh_fruit']
+  - docs/errors/error_05_wiki_bahnmoeller_540b57c238.jpg | fp=[] | fn=['fresh_fruit', 'fresh_fruit', 'fresh_fruit']
+  - docs/errors/error_06_wiki_assianir_fa35f2ca46.jpg | fp=['misclassified_as_rotten_fruit'] | fn=['fresh_fruit']
+  - docs/errors/error_07_wiki_mohandoss_sampath_33b07.jpg | fp=['misclassified_as_rotten_fruit'] | fn=['fresh_fruit']
+  - docs/errors/error_08_wiki_digihum_3e3b4cc106.jpg | fp=['misclassified_as_rotten_fruit'] | fn=[]

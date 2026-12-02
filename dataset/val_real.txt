@@ -1,0 +1,17 @@
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_acabashi_ccd66a5ff3.jpg
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_algont_at_dutch_wikipedia_c12a25ff0b.jpg
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_aussiegall_from_sydney_australia_1dde1650f9.jpg
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_gaurav_dhwaj_khadka_62c922de56.jpg
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_gaurav_dhwaj_khadka_c6ea107b4e.jpg
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_guja_bergel_fb4082d9df.jpg
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_jeanled11_99a4e90b32.jpg
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_karl_thomas_moore_643b5ac915.jpg
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_keith_seifert_ebc522545d.jpg
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_marc_lautenbacher_f4ded104bb.jpg
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_mariuszjbie_27449451ba.jpg
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_mariuszjbie_466aeaae2c.jpg
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_michael_johnson_dfbb6e4d96.jpg
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_nenad_stojkovic_db4d96488c.jpg
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_roberta_sorge_robertina_386d846f39.jpg
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_shixart1985_61ccb1c2e8.jpg
+D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset\images\val\wiki_shixart1985_f4bd1439fa.jpg

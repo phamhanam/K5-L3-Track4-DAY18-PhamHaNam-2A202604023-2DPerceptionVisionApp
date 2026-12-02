@@ -1,0 +1,15 @@
+{
+  "wiki_acabashi_b2a1be626c": {"drop_image": true},
+  "wiki_edna_winti_c89b5accc7": {"drop_image": true},
+  "wiki_edna_winti_e2a6d9954f": {"drop_image": true},
+  "wiki_acabashi_ccd66a5ff3": {"flip_boxes": {"0": 0}},
+  "wiki_gaurav_dhwaj_khadka_62c922de56": {"flip_boxes": {"0": 0}},
+  "wiki_janine_pohl_jacoon_0d12b3cf2a": {"drop_image": true},
+  "wiki_tuv_lkin_from_lisboa_portugal_ab04c8a774": {"drop_image": true},
+  "wiki_bahnmoeller_540b57c238": {"flip_boxes": {"0": 0, "1": 0, "2": 0, "3": 0, "4": 0}},
+  "wiki_bahnmoeller_561adea8cf": {"flip_boxes": {"0": 0, "2": 0}},
+  "wiki_judgefloro_db32c2cd35": {"flip_boxes": {"0": 0, "1": 0, "2": 0, "3": 0}},
+  "wiki_cogdogblog_c4e94fefb9": {"flip_boxes": {"0": 0}},
+  "wiki_general_sisi_b192748994": {"flip_boxes": {"0": 0, "1": 0}},
+  "wiki_choo_yut_shing_from_singapore_si_68c333aa8f": {"drop_boxes": [1, 2, 3, 4]}
+}

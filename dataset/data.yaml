@@ -1,0 +1,7 @@
+path: D:\AI20K\Day18\K5-L3-Track4-DAY18-PhamHaNam-2A202604023-2DPerceptionVisionApp\dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: fresh_fruit
+  1: rotten_fruit

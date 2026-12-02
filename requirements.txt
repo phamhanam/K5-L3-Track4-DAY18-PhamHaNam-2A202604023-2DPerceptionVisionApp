@@ -1,0 +1,13 @@
+torch>=2.1.0
+torchvision>=0.16.0
+ultralytics>=8.3.0
+streamlit>=1.35.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0
+PyYAML>=6.0
+pytest>=8.0.0
+# Optional CLIP helper for pre-labeling & zero-shot baseline:
+# pip install git+https://github.com/openai/CLIP.git

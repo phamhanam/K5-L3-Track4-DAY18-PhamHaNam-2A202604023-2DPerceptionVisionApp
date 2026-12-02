@@ -1,0 +1,3 @@
+tag,data_yaml,epochs,imgsz,val_map50,val_map50_95,val_precision,val_recall,selected
+baseline_real_only,data_real_only.yaml,35,416,0.849,0.7135,0.6652,0.8065,yes
+final_real_plus_synth,data.yaml,35,416,0.785,0.7055,0.9648,0.5817,no

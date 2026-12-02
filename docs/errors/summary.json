@@ -1,0 +1,106 @@
+[
+  {
+    "file": "docs/errors/error_01_wiki_cogdogblog_ccd5cd1236.jpg",
+    "stem": "wiki_cogdogblog_ccd5cd1236",
+    "gt_count": 7,
+    "pred_count": 1,
+    "fp_reasons": [],
+    "fn_classes": [
+      "fresh_fruit",
+      "fresh_fruit",
+      "fresh_fruit",
+      "fresh_fruit",
+      "fresh_fruit",
+      "fresh_fruit"
+    ]
+  },
+  {
+    "file": "docs/errors/error_02_wiki_judgefloro_db32c2cd35.jpg",
+    "stem": "wiki_judgefloro_db32c2cd35",
+    "gt_count": 4,
+    "pred_count": 1,
+    "fp_reasons": [
+      "false_positive"
+    ],
+    "fn_classes": [
+      "fresh_fruit",
+      "fresh_fruit",
+      "fresh_fruit",
+      "fresh_fruit"
+    ]
+  },
+  {
+    "file": "docs/errors/error_03_wiki_algirdas_at_lithuanian_.jpg",
+    "stem": "wiki_algirdas_at_lithuanian_wikipedia_46074c71d7",
+    "gt_count": 1,
+    "pred_count": 3,
+    "fp_reasons": [
+      "false_positive",
+      "false_positive",
+      "false_positive"
+    ],
+    "fn_classes": [
+      "rotten_fruit"
+    ]
+  },
+  {
+    "file": "docs/errors/error_04_wiki_bahnmoeller_561adea8cf.jpg",
+    "stem": "wiki_bahnmoeller_561adea8cf",
+    "gt_count": 3,
+    "pred_count": 1,
+    "fp_reasons": [
+      "false_positive"
+    ],
+    "fn_classes": [
+      "fresh_fruit",
+      "fresh_fruit",
+      "fresh_fruit"
+    ]
+  },
+  {
+    "file": "docs/errors/error_05_wiki_bahnmoeller_540b57c238.jpg",
+    "stem": "wiki_bahnmoeller_540b57c238",
+    "gt_count": 5,
+    "pred_count": 2,
+    "fp_reasons": [],
+    "fn_classes": [
+      "fresh_fruit",
+      "fresh_fruit",
+      "fresh_fruit"
+    ]
+  },
+  {
+    "file": "docs/errors/error_06_wiki_assianir_fa35f2ca46.jpg",
+    "stem": "wiki_assianir_fa35f2ca46",
+    "gt_count": 1,
+    "pred_count": 1,
+    "fp_reasons": [
+      "misclassified_as_rotten_fruit"
+    ],
+    "fn_classes": [
+      "fresh_fruit"
+    ]
+  },
+  {
+    "file": "docs/errors/error_07_wiki_mohandoss_sampath_33b07.jpg",
+    "stem": "wiki_mohandoss_sampath_33b0779aed",
+    "gt_count": 1,
+    "pred_count": 1,
+    "fp_reasons": [
+      "misclassified_as_rotten_fruit"
+    ],
+    "fn_classes": [
+      "fresh_fruit"
+    ]
+  },
+  {
+    "file": "docs/errors/error_08_wiki_digihum_3e3b4cc106.jpg",
+    "stem": "wiki_digihum_3e3b4cc106",
+    "gt_count": 3,
+    "pred_count": 4,
+    "fp_reasons": [
+      "misclassified_as_rotten_fruit"
+    ],
+    "fn_classes": []
+  }
+]
